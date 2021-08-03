@@ -13,6 +13,8 @@
 139.159.182.207 [共识节点]
 ```
 
+ 区块链浏览器(临时地址)  http://139.159.182.207:13809/index 
+
 ## 代码 
 
  1. https://github.com/assetcloud/AssetChain/tree/test-chain
