@@ -6,7 +6,7 @@ P2P 模块是处理节点相互通信的组件，包括节点发现并建立连�
 
 ### 2.1 P2P 上下文
 
-![P2P上下文](https://public.33.cn/web/storage/upload/20190717/21b85f1b5fe2f87ef04e73e07af30fa5.jpg)
+![P2P上下文](https://raw.githubusercontent.com/wiki/assetcloud/AssetChain/images/p2p.jpg)
 
 - 与 Mempool 模块的交互：广播 Mempool 模块发送过来的交易，获取 Mempool 模块中的交易
 - 与 Blockchain 模块的交互：广播 Blockchain 模块发送过来的区块，处理获取 peer 信息的请求，处理从对端下载区块和区块头的请求
