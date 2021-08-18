@@ -12,7 +12,7 @@ Github文件位置：chain33/system/mempool/
 
 > 下图就是各模块与mempool的消息交互图
 
-![mempool 模块交互逻辑图](https://raw.githubusercontent.com/wiki/assetcloud/AssetChain/images/mempool.jpg)
+![mempool 模块交互逻辑图](https://raw.githubusercontent.com/wiki/assetcloud/AssetChain/images/mempool.png)
 
 > mempool与 blockchain的交互:
 
