@@ -5,7 +5,7 @@
 
 App（Application）即应用，也就是我们常说的软件，在计算机诞生之后有限的几十年里，也经历了好几代演变，可以简单概括如下：
 
-![App发展史](https://raw.githubusercontent.com/wiki/assetcloud/AssetChain/images/dapp1.jpg"App发展史")
+![App发展史](https://raw.githubusercontent.com/wiki/assetcloud/AssetChain/images/dapp1.jpg "App发展史")
 
 - **单机App:**
 
