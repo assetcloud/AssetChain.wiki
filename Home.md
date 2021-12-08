@@ -1,19 +1,20 @@
 
 # 项目进展
 
-##  部署测试环境节点
+##  部署环境节点
 
 ```
-218.75.123.183 [共识节点]  
 124.71.221.14 [共识节点]
+218.75.123.183 [普通节点]  
 124.71.64.250  [普通节点]
+...
 ```
 
  区块链浏览器(临时地址)  http://124.71.221.14:13809/index 
 
 ## 代码 
 
- 1. https://github.com/assetcloud/AssetChain/tree/test-chain
+ 1. https://github.com/assetcloud/AssetChain/
 
 ## 加入节点
 
