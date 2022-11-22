@@ -2,10 +2,10 @@
 
 ## 1. 配置metaMask连接到资产链
 1.  Chrome或Firefox浏览器安装metamask插件（一定要从官网下载），创建助记词后添加资产链的连接 
-![平行链连接](/resources/metamask_connection.png)  
+![平行链连接](/assetcloud/AssetChain/wiki/resources/metamask_connection.png)  
 
-- 资产链网络名称： asset_Chain  
-- 资产链RPC URL: http://124.71.110.109:8547  
+- 资产链网络名称： AssetChain  
+- 资产链RPC URL: http://124.71.110.109:8547 (以实际为准) 
 - 资产链ID: 898  
 - 货币符号：AS 
 
