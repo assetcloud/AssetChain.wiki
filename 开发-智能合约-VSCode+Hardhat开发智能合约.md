@@ -27,7 +27,7 @@ npm install --save-dev hardhat
 npx hardhat
 ```  
 用键盘选择Create an empty hardhat.config.js并按回车键
-![harhat](/resources/hardhat_select.png)  
+![harhat](/assetcloud/AssetChain/wiki/resources/hardhat_select.png)  
 6. 安装harthat-toolbox插件
 ```  
 npm install --save-dev @nomicfoundation/hardhat-toolbox
@@ -152,4 +152,4 @@ module.exports = {
 ```
 npx hardhat run scripts/deploy.js --network assetChain
 ```
-![result](/resources/run_result.png)  
+![result](/assetcloud/AssetChain/wiki/resources/run_result.png)  
