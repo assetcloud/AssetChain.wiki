@@ -41,13 +41,13 @@
        }
    }
 ```
-![Image text](/resources/remix1.png) 
+![Image text](/assetcloud/AssetChain/wiki/resources/remix1.png) 
 - **编译合约**：选用的编译器版本要大于等于合约中要求的版本
-![Image text](/resources/remix2.png)  
+![Image text](/assetcloud/AssetChain/wiki/resources/remix2.png)  
 - **metamask连接remix**：环境选择[Injected Provider - MetaMask] --  弹出metamask插件，提示允不允许连接此网站 -- 选择连接， 连接成功后metemask中配置的chainID和用户账户地址都会在remix界面中显示。  
-![Image text](/resources/remix3.png)   
+![Image text](/assetcloud/AssetChain/wiki/resources/remix3.png)   
 - **部署合约到资产链上**：选择[deploy]按钮 -- 弹出matemask插件，提示部署合约所需的GAS费 (确保资产链上要拥有一定数量的燃料 )
-![Image text](/resources/remix4.png)   
+![Image text](/assetcloud/AssetChain/wiki/resources/remix4.png)   
 左侧红框中Deployed Contracts:  部署好的合约地址  
 - status: 合约部署的结果  
 - transaction hash: 合约部署成功返回的hash值  
@@ -75,25 +75,25 @@
 }
 ```
 - 编辑好内容后，存成自定义.json文件，然后上传Pinata, 并获得json文件的路径：https://gateway.pinata.cloud/ipfs/QmZJPqNe2aukXrr2wErXaQhvRdiQcxWQpBW7xpMroLpXeg 
-![上传文件](/resources/NFT_METAMASK.png) 
+![上传文件](/assetcloud/AssetChain/wiki/resources/NFT_METAMASK.png) 
 
 ## 4. 发行上述图片对应的NFT资产
 - **调用合约**：点击[Deployed Contracts]边上下拉箭头，再点击[mint]函数边上的下拉箭头，输入mint函数所需的参数(注意数据类型要和solidity合约中定义的保持一致)    
-![发行NFT](/resources/Create_NFT.png) 
+![发行NFT](/assetcloud/AssetChain/wiki/resources/Create_NFT.png) 
 调用函数：mintNFT  
 参数recipient：区块链地址，指定NFT拥有者  
 参数tokenURI: 上文获得的json文件路径  
 点击[transact]后，再通过小狐狸签名，就完成了NFT的发行。
 
 - **查询结果**：点击[Deployed Contracts]边上下拉箭头，再点击[balanceof]函数边上的下拉箭头，输入balanceof函数所需的参数,点击[call]按钮查询  
-![Image text](/resources/remix6.png)  
+![Image text](/assetcloud/AssetChain/wiki/resources/remix6.png)  
 
 ## 5. 在MetaMask钱包中导入上述NFT资产
 - 打开MetaMask手机APP， 进入到[收藏品]标签页
-![收藏品检查](/resources/MetaMast_NFT_Check.jpg) 
+![收藏品检查](/assetcloud/AssetChain/wiki/resources/MetaMast_NFT_Check.jpg) 
 - 点击[添加收藏品]
 填入NFT合约地址（在上述remix部署合约后可以获得）  
 填入NFT ID值 
-![收藏品导入](/resources/MetaMast_NFT_Import.jpg) 
+![收藏品导入](/assetcloud/AssetChain/wiki/resources/MetaMast_NFT_Import.jpg) 
 - 点击[添加]按钮,再刷新页面，就可在钱包中看到NFT资产的属性值和图片
-![收藏品查看](/resources/MetaMast_NFT_Show.jpg) 
+![收藏品查看](/assetcloud/AssetChain/wiki/resources/MetaMast_NFT_Show.jpg) 
